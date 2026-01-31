@@ -1,0 +1,35 @@
+<div class="login-container">
+  <mat-card class="example-card" appearance="outlined">
+    <mat-card-header class="login-header">
+      <mat-card-title>เข้าสู่ระบบ</mat-card-title>
+      <!-- <mat-card-subtitle>Dog Breed</mat-card-subtitle> -->
+    </mat-card-header>
+    <mat-card-content>
+      <form class="form-container">
+        <div class="form-field-container">
+          <mat-form-field class="example-full-width">
+            <mat-label>Username</mat-label>
+            <input type="text" matInput [(ngModel)]="loginPayload.username" name="username" (change)="clearErrorObj('username')">
+          </mat-form-field>
+          <label class="errorMessage" *ngIf="errorObj['username']">
+            {{ errorObj['username'] }}
+          </label>
+        </div>
+
+        <div class="form-field-container">
+          <mat-form-field class="example-full-width">
+            <mat-label>Password</mat-label>
+            <input type="password" matInput [(ngModel)]="loginPayload.password" name="password" (change)="clearErrorObj('password')">
+          </mat-form-field>
+          <label class="errorMessage" *ngIf="errorObj['password']">
+            {{ errorObj['password'] }}
+          </label>
+        </div>
+      </form>
+    </mat-card-content>
+    <mat-card-actions class="login-action">
+      <button mat-raised-button color="primary" (click)="onSubmitLogin()">ลงชื่อเข้าใช้งาน</button>
+      <button mat-stroked-button color="secondary" (click)="navigateTo('register')">สมัครสมาชิก</button>
+    </mat-card-actions>
+  </mat-card>
+</div>

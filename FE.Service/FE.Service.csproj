@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DB.Domain\DB.Domain.csproj" />
+    <ProjectReference Include="..\DB.Service\DB.Service.csproj" />
+    <ProjectReference Include="..\FE.Domain\FE.Domain.csproj" />
+  </ItemGroup>
+	
+
+
+</Project>

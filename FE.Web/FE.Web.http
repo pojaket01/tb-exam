@@ -1,0 +1,6 @@
+@FE.Web_HostAddress = http://localhost:5002
+
+GET {{FE.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

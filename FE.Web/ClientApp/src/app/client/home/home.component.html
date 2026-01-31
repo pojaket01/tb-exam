@@ -1,0 +1,16 @@
+<div class="home-container">
+  <mat-card class="example-card" appearance="outlined">
+    <mat-card-header class="home-header">
+      <mat-card-title>ยินดีต้อนรับ</mat-card-title>
+      <!-- <mat-card-subtitle>Dog Breed</mat-card-subtitle> -->
+    </mat-card-header>
+    <mat-card-content>
+
+      <p>{{ userData.username }}</p>
+
+    </mat-card-content>
+    <mat-card-actions class="home-action">
+      <button mat-raised-button color="primary" (click)="onClickLogout()">ลงชื่อออก</button>
+    </mat-card-actions>
+  </mat-card>
+</div>
